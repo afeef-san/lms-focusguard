@@ -1,0 +1,6 @@
+{
+  "name": "FocusGuard LMS",
+  "description": "An AI-powered engagement intelligence LMS and student wellness dashboard engineered for UiTM FSKM with non-invasive local gaze, activity, and presence metrics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
